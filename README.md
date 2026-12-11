@@ -1,0 +1,50 @@
+# de1app profiles
+
+Espresso, tea and pour-over profiles for the Decent Espresso app (de1app) that used to come with the app. Install them from [Decent Commons](https://decentespresso.com/commons/profiles/): in the app, the cloud button on the Presets page.
+
+- 7g basket.tcl
+- Damians_Q.tcl
+- EspressoForge_Dark.tcl
+- EspressoForge_Light.tcl
+- Filter_20.tcl
+- Filter_21.tcl
+- Gentle flat 2.5 ml per second.tcl
+- Gentle preinfusion flow profile.tcl
+- Gentler but still traditional 8.4 bar.tcl
+- Hybrid pour over espresso.tcl
+- Innovative long preinfusion.tcl
+- Italian Australian espresso.tcl
+- Low pressure lever machine at 6 bar.tcl
+- Pour over.tcl
+- Preinfuse then 45ml of water.tcl
+- Steam_only.tcl
+- Tea_portafilter__Blue_Willow_Black_Honey_Oolong.tcl
+- Tea_portafilter__Blue_Willow_Tsuyuhikari_Sencha.tcl
+- Tea_portafilter__Blue_Willow_Tsuyuhikari_Sensha.tcl
+- Tea_portafilter__Blue_Willow_black_phoenix_1.tcl
+- Tea_portafilter__Blue_Willow_black_phoenix_2.tcl
+- Tea_portafilter__Blue_Willow_lunar_winter.tcl
+- Trendy 6 bar low pressure shot.tcl
+- Two spring lever machine to 9 bar.tcl
+- Weiss_advanced_spring_lever.tcl
+- adaptive_allonge.tcl
+- adaptive_espresso.tcl
+- cold_brew.tcl
+- e61 classic gently up to 10 bar.tcl
+- e61 rocketing up to 10 bar.tcl
+- e61 with fast preinfusion to 9 bar.tcl
+- kalita_20.tcl
+- manual_flow.tcl
+- manual_pressure.tcl
+- tea_in_a_basket.tcl
+- tea_portafilter_chinese_green.tcl
+- tea_portafilter_japanese_green.tcl
+- tea_portafilter_no_pressure.tcl
+- tea_portafilter_oolong.tcl
+- tea_portafilter_oolong_dark.tcl
+- tea_portafilter_pressurized.tcl
+- tea_portafilter_tisane.tcl
+- tea_portafilter_white.tcl
+- v60-15g.tcl
+- v60-20g.tcl
+- v60-22g.tcl
